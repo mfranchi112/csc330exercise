@@ -1,0 +1,14 @@
+Q1: We didn't need sudo because lab.js doesn't use ports or resources. 
+
+Q2: lab.js reads the file plain.txt and prints its contents to the console
+
+Q3: readFile is asynchronous, so "after readFile" appears before the filecontents
+
+Q4: toString('utf8') converts the buffe into readable text 
+
+Q5: We don't need toSTring because the browser can directly interpret the file based on Content-Type
+
+Q6: You can use a library to detect file types for you
+
+Q7: Use req.url to check what the client is asking for. If it's a request fir a file, use fs.readFile with the correct Content-Type. If it's a requst for a specific route, send back a custom response after the code. 
+
